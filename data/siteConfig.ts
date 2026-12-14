@@ -23,7 +23,7 @@ export const siteConfig = {
   role: "Independent Video Editor & Visual Storyteller",
 
   /** Public URL of the deployed site — used for SEO / social previews. */
-  url: "https://yourdomain.com",
+  url: "https://quaint-portfolio-eight.vercel.app",
 
   /** SEO description (shown in Google results and link previews). */
   description:
